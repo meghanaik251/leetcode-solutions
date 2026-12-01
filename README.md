@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/meghanaik251/leetcode-solutions/tree/master/0007-reverse-integer) |
+| [0412-fizz-buzz](https://github.com/meghanaik251/leetcode-solutions/tree/master/0412-fizz-buzz) |
 ## Array
 |  |
 | ------- |
@@ -17,4 +18,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/meghanaik251/leetcode-solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+## String
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/meghanaik251/leetcode-solutions/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/meghanaik251/leetcode-solutions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
