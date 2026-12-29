@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/meghanaik251/leetcode-solutions/tree/master/0412-fizz-buzz) |
+| [0696-count-binary-substrings](https://github.com/meghanaik251/leetcode-solutions/tree/master/0696-count-binary-substrings) |
 ## Simulation
 |  |
 | ------- |
@@ -34,4 +35,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/meghanaik251/leetcode-solutions/tree/master/0191-number-of-1-bits) |
+## Two Pointers
+|  |
+| ------- |
+| [0696-count-binary-substrings](https://github.com/meghanaik251/leetcode-solutions/tree/master/0696-count-binary-substrings) |
 <!---LeetCode Topics End-->
